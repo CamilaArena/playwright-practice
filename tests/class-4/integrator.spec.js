@@ -33,7 +33,7 @@ test.describe('Cart tests', () => {
         await page.locator('[data-test="add-to-cart-sauce-labs-backpack"]').click();
         // Add Sauce Labs bike light to the cart.
         await page.locator('[data-test="add-to-cart-sauce-labs-bike-light"]').click();
-        // Verify that the cart badge displays 1.
+        // Verify that the cart badge displays 2.
         await expect(page.locator('[data-test="shopping-cart-badge"]')).toHaveText(
             "2",
         );
